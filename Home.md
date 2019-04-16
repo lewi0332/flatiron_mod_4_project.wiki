@@ -20,9 +20,9 @@ We will test several models and feature engineering practices to determine the b
 
 # A Social Media Influencer Recommendation 
 
-We connected with [Fohr](http:www.fohr.co) to assist this business with a real world problem.  Fohr connects retail fashion brands with social media influencers with the intention to develop an advertising relationship. Influential social media accounts use their channels to promote products to their followers and Fohr connects influencers to new brands. These relationships are becoming a core strategy of modern marketing efforts and creates a more engaged and credible endorsement. However, while the resulting endorsement is more impactful, it is also smaller in reach and requires a lot of labor to discovering the right brand/influencer match. 
+We connected with [Fohr](http:www.fohr.co) to assist this business with a real world problem.  Fohr connects retail fashion brands with social media influencers with the intention to develop an advertising relationship. Influential social media accounts use their channel to promote products to their followers and Fohr connects influencers to new brands. These relationships are becoming a core strategy of modern marketing efforts and creates a more engaged and credible endorsement for brands. However, while the resulting endorsement is more impactful, it is also smaller in reach and requires a lot of labor to discovering the right brand/influencer partnership. 
 
-Fohr asked to create a more sophisticated recommendation system which could speed up the search process for brands looking for new social media accounts to work with.  
+Fohr asked to create a more sophisticated recommendation system which could speed up the search process for brands looking for social media accounts to work with.  
 
 To solve this problem we have data from each post of the social media accounts that participate with Fohr. This includes: 
 
@@ -32,7 +32,7 @@ To solve this problem we have data from each post of the social media accounts t
 | Post Interactions | Post Comments | Post Caption | Post Mentions | Post Hashtags |
 
 
-Additionally with each post is an implicit category that has been selected by each user:
+Additionally, with each post is an implicit category that has been selected by each user:
 
 |  Explicit Categories  |  |  | | |
 | :-------------: | :-------------: | :-------------: | :-------------: | :-------------: |
@@ -44,9 +44,9 @@ Additionally with each post is an implicit category that has been selected by ea
 
 
 
-## The problem: Given 'User X', find a specified quantity of users with a similar representation. 
+## The problem: Given 'User X', find a specified quantity of similar users. 
 
-While the business' site has filtering capabilities for certain attributes, we believe we can use Machine Learning techniques to create a more sophisticated correlation not simply on each users demographics, but on a complex set of features that will include a mathematical representation of each users captions using Natural Language Processing. This will allow brands to find new social media influencers they may not have considered previously.
+While the business' site has filtering capabilities for the attributes of each user, we believe we can use Machine Learning techniques to create a more sophisticated correlation. We will combine set of features that will include a mathematical representation of each users caption data using Natural Language Processing. This will allow brands to find new social media influencers they may not have previously considered or may not have had the time to research caption topics.
 
 Importantly, most brands are looking for users with a similar follower count as this generally determines the cost per post and matches marketing strategy: 
 
@@ -132,4 +132,3 @@ Lorem Ipsum
 ## Next Steps
 
 Lorem Ipsum
-
