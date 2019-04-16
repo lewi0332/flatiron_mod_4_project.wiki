@@ -64,7 +64,8 @@ We will address this issue by carefully constructing our model to be certain thi
 
 Fohr will share data in the form of a .csv file with post data.  The Data has been extracted from an Elastic database and manually imported. The file arrived in a format that was far from ideal for our intention to use Python and Pandas for data manipulation. This required some significant manipulation even before we began preprocessing and early data analysis. 
 
-*Data Manipulation*
+**Data Manipulation**
+
 Upon creating a Pandas DataFrame with the CSV file we saw that all data was concatenated into a single cell. This required some creativity in splitting into new columns. From there we performed the following preprocessing actions on the data features: 
 
 - Convert categories into single columns with a "One Hot" label.
