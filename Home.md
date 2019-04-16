@@ -18,7 +18,7 @@ The requirements of this project are to use one of the following topics covered 
 We will test several models and feature engineering practices to determine the best application for this domain. 
 
 
-## A Social Media Influencer Recommendation 
+# A Social Media Influencer Recommendation 
 
 We connected with [Fohr](http:www.fohr.co) to assist this business with a real world problem.  Fohr connects retail fashion brands with social media influencers with the intention to develop an advertising relationship. Influential social media accounts use their channels to promote products to their followers and Fohr connects influencers to new brands. These relationships are becoming a core strategy of modern marketing efforts and creates a more engaged and credible endorsement. However, while the resulting endorsement is more impactful, it is also smaller in reach and requires a lot of labor to discovering the right brand/influencer match. 
 
