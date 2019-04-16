@@ -102,16 +102,17 @@ Initially a K-Means Clustering algorithm was used to model the data into a pre-d
 
 We determined that a Cosine Similarity will allow for a mathematical distance between users and additionally add functionality in choosing the number of users to view in closest proximity. Additionally, this method allows for a very interpretable results. 
 
+
+
+**Scale data**
+
+**Adjust features to over produce**
+
+**Function to calculate distance from a particular user and return x number of similar users** 
+
 A detailed explanation of the process in using Cosine Similarity can be seen here: 
 
-[Cosine Similarity Wiki]
-
-Scale data
-
-Adjust features to over produce
-
-Function to calculate distance from a particular user and return x number of similar users. 
-
+[Cosine Similarity Wiki](https://github.com/lewi0332/flatiron_mod_4_project/wiki/Cosine-Similarity)
 --- 
 
 ## Results
@@ -121,7 +122,6 @@ Lorem Ipsum
 ---
 
 ## Next Steps
-
 
 
 
