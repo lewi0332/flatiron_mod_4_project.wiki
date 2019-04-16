@@ -82,7 +82,7 @@ In our final data cleaning process, we joined all of our numerical based feature
 
 For detailed steps in our cleaning process and code snippets, please see: 
 
-[Data Cleaning Wiki Page](https://github.com/lewi0332/flatiron_mod_4_project/wiki/Data-Cleaning-Process) 
+[Data Cleaning Detail](https://github.com/lewi0332/flatiron_mod_4_project/wiki/Data-Cleaning-Process) 
 ---
 
 ## Natural Language Processing 
@@ -91,6 +91,9 @@ In the next step we will perform some complex processing on each users text data
 
 
 Lorem Ipsum
+
+[NLP Detail](https://github.com/lewi0332/flatiron_mod_4_project/wiki/Natural-Language-Processing)
+--- 
 
 
 ## Cosine Similarity
@@ -111,7 +114,7 @@ We determined that a Cosine Similarity will allow for a mathematical distance be
 
 A detailed explanation of the process in using Cosine Similarity can be seen here: 
 
-[Cosine Similarity Wiki](https://github.com/lewi0332/flatiron_mod_4_project/wiki/Cosine-Similarity)
+[Cosine Similarity Detail](https://github.com/lewi0332/flatiron_mod_4_project/wiki/Cosine-Similarity)
 --- 
 
 ## Results
@@ -121,7 +124,6 @@ Lorem Ipsum
 ---
 
 ## Next Steps
-
 
 
 
