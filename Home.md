@@ -28,42 +28,25 @@ Fohr asked to create a more sophisticated recommendation system which could spee
 
 To solve this problem we have data from each post of the social media accounts that participate with Fohr. This includes: 
 
-- User Birthday
-- User Gender
-- Post Time
-- Post Followers
-- Post Likes
-- Post Interactions
-- Post Comments
-- Post Caption
-- Post Mentions
-- Post Hashtags
+|  Data  |  |  | | |
+| :-------------: | :-------------: | :-------------: | :-------------: | :-------------: |
+| User Birthday  | User Gender | Post Time | Post Followers | Post Likes |
+| Post Interactions | Post Comments | Post Caption | Post Mentions | Post Hashtags |
+
+
+
 
 Additionally with each post is an implicit category that has been selected by each user:
 
-- Beauty 
-- Photography
-- Illustration
-- Vlog
-- Food
-- Artist
-- Musician/DJ
-- Tech
-- Parenting
-- Entertainment
-- Fitness
-- DIY
-- Health/Wellness
-- Automotive
-- Home Decor
-- Art/Design
-- Travel
-- Fashion
-- Lifestyle
-- Menswear
-- Models
-- News
-- Personal Style
+|  Explicit Categories  |  |  | | |
+| :-------------: | :-------------: | :-------------: | :-------------: | :-------------: |
+| Beauty  | Photography  | Illustration  |  DIY | Travel |
+| Vlog  | Food | Artist | Musician/DJ | Fashion |
+| Tech | Parenting | Entertainment | Fitness | Lifestyle |
+| Health/Wellness | Automotive | Home Decor | Art/Design | Menswear |
+| Models | News | Personal Style |  |  |
+
+
 
 ## The Problem: Given 'User X', find a specified quantity of users with a similar representation. 
 
@@ -77,7 +60,7 @@ Importantly, most brands are looking for users with a similar follower count as 
 We will address this issue by carefully constructing our model to be certain this feature is prominently represented. 
 
 ---
-# Data Import 
+## Data Import 
 
 Fohr will share data in the form of a .csv file with post data.  The Data has been extracted from an Elastic database and manually imported. The file arrived in a format that was far from ideal for our intention to use Python and Pandas for data manipulation. This required some significant manipulation even before we began preprocessing and early data analysis. 
 
@@ -89,20 +72,58 @@ Upon creating a Pandas DataFrame with the CSV file we saw that all data was conc
 - Convert Post time into the Day-of-week and Hour. 
 - Clean text data to remove foreign characters and some punctuation from Captions, Mentions, and Hashtags
 
-*Text Data*
+**Text Data**
 
 Next we further cleaned our 3 text based columns and joined all text into a single grouped by each user id. We then saved this data frame to a new csv to be used in the next step of Natural Language Processing.
 
-*Numerical Data* 
+**Numerical Data** 
 
 In our final data cleaning process, we joined all of our numerical based features in to single DataFrame. We then grouped each users data into a single row and aggregated their per post data by the mean. 
 
 For detailed steps in our cleaning process and code snippets, please see: 
 
-Data Cleaning Wiki Page 
+[Data Cleaning Wiki Page](https://github.com/lewi0332/flatiron_mod_4_project/wiki/Data-Cleaning-Process) 
 
 ---
 
 ## Natural Language Processing 
 
 In the next step we will perform some complex processing on each users text data. 
+
+
+Lorem Ipsum
+
+
+## Cosine Similarity
+
+In this step we calculate a distance from a particular user given all features combined. 
+
+Initially a K-Means Clustering algorithm was used to model the data into a pre-determined number of clusters of like users. This method produced interesting results that may work for another application. Certain clusters were much more popular than others. This would produce vague results for many users and very specific results for others. 
+
+We determined that a Cosine Similarity will allow for a mathematical distance between users and additionally add functionality in choosing the number of users to view in closest proximity. Additionally, this method allows for a very interpretable results. 
+
+A detailed explanation of the process in using Cosine Similarity can be seen here: 
+
+[Cosine Similarity Wiki]
+
+Scale data
+
+Adjust features to over produce
+
+Function to calculate distance from a particular user and return x number of similar users. 
+
+--- 
+
+## Results
+
+Lorem Ipsum 
+
+---
+
+## Next Steps
+
+
+
+
+
+
