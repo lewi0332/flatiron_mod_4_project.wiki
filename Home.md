@@ -1,4 +1,5 @@
 # Module 4 Project
+---
 
 ## Flatiron School - NYC 
 
@@ -64,8 +65,44 @@ Additionally with each post is an implicit category that has been selected by ea
 - News
 - Personal Style
 
-### Problem: Given 'User X' find a specified quantity of users who look similar. 
+## The Problem: Given 'User X', find a specified quantity of users with a similar representation. 
 
-While the business' site has filtering capabilities, we believe we can use Machine Learning techniques to create a more sophisticated correlation not simply on each users demographics, but on a complex set of features that will include a mathematical representation of each users captions using Natural Language Processing. 
+While the business' site has filtering capabilities for certain attributes, we believe we can use Machine Learning techniques to create a more sophisticated correlation not simply on each users demographics, but on a complex set of features that will include a mathematical representation of each users captions using Natural Language Processing. This will allow brands to find new social media influencers they may not have considered previously.
 
+Importantly, most brands are looking for users with a similar follower count as this generally determines the cost per post and matches marketing strategy: 
 
+- small following/wide distribution = credibility
+- large following/narrow distribution = awareness
+
+We will address this issue by carefully constructing our model to be certain this feature is prominently represented. 
+
+---
+# Data Import 
+
+Fohr will share data in the form of a .csv file with post data.  The Data has been extracted from an Elastic database and manually imported. The file arrived in a format that was far from ideal for our intention to use Python and Pandas for data manipulation. This required some significant manipulation even before we began preprocessing and early data analysis. 
+
+*Data Manipulation*
+Upon creating a Pandas DataFrame with the CSV file we saw that all data was concatenated into a single cell. This required some creativity in splitting into new columns. From there we performed the following preprocessing actions on the data features: 
+
+- Convert categories into single columns with a "One Hot" label.
+- Convert birthday into a single year value
+- Convert Post time into the Day-of-week and Hour. 
+- Clean text data to remove foreign characters and some punctuation from Captions, Mentions, and Hashtags
+
+*Text Data*
+
+Next we further cleaned our 3 text based columns and joined all text into a single grouped by each user id. We then saved this data frame to a new csv to be used in the next step of Natural Language Processing.
+
+*Numerical Data* 
+
+In our final data cleaning process, we joined all of our numerical based features in to single DataFrame. We then grouped each users data into a single row and aggregated their per post data by the mean. 
+
+For detailed steps in our cleaning process and code snippets, please see: 
+
+Data Cleaning Wiki Page 
+
+---
+
+## Natural Language Processing 
+
+In the next step we will perform some complex processing on each users text data. 
