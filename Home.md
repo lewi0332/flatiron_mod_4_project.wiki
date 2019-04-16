@@ -7,8 +7,6 @@
 
 ## Contributors - [Luke Borsare](https://github.com/eb9982) and [Derrick Lewis](https://github.com/lewi0332)
 
-### 
-
 The requirements of this project are to use one of the following topics covered in module 4 to build a model.
 
 - Time Series
@@ -34,8 +32,6 @@ To solve this problem we have data from each post of the social media accounts t
 | Post Interactions | Post Comments | Post Caption | Post Mentions | Post Hashtags |
 
 
-
-
 Additionally with each post is an implicit category that has been selected by each user:
 
 |  Explicit Categories  |  |  | | |
@@ -48,7 +44,7 @@ Additionally with each post is an implicit category that has been selected by ea
 
 
 
-## The Problem: Given 'User X', find a specified quantity of users with a similar representation. 
+## The problem: Given 'User X', find a specified quantity of users with a similar representation. 
 
 While the business' site has filtering capabilities for certain attributes, we believe we can use Machine Learning techniques to create a more sophisticated correlation not simply on each users demographics, but on a complex set of features that will include a mathematical representation of each users captions using Natural Language Processing. This will allow brands to find new social media influencers they may not have considered previously.
 
@@ -84,6 +80,8 @@ In our final data cleaning process, we joined all of our numerical based feature
 For detailed steps in our cleaning process and code snippets, please see: 
 
 [Data Cleaning Detail](https://github.com/lewi0332/flatiron_mod_4_project/wiki/Data-Cleaning-Process) 
+--
+
 ---
 
 ## Natural Language Processing 
@@ -94,7 +92,12 @@ In the next step we will perform some complex processing on each users text data
 Lorem Ipsum
 
 [NLP Detail](https://github.com/lewi0332/flatiron_mod_4_project/wiki/Natural-Language-Processing)
---- 
+--
+
+---### ## # # 
+***
+
+***
 
 
 ## Cosine Similarity
@@ -116,7 +119,9 @@ We determined that a Cosine Similarity will allow for a mathematical distance be
 A detailed explanation of the process in using Cosine Similarity can be seen here: 
 
 [Cosine Similarity Detail](https://github.com/lewi0332/flatiron_mod_4_project/wiki/Cosine-Similarity)
---- 
+--
+
+---
 
 ## Results
 
@@ -126,6 +131,5 @@ Lorem Ipsum
 
 ## Next Steps
 
-
-
+Lorem Ipsum
 
