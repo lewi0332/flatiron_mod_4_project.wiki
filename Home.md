@@ -26,21 +26,21 @@ Fohr asked to create a more sophisticated recommendation system which could spee
 
 To solve this problem we have data from each post of the social media accounts that participate with Fohr. This includes: 
 
-|  Data  |  |  | | |
-| :-------------: | :-------------: | :-------------: | :-------------: | :-------------: |
-| User Birthday  | User Gender | Post Time | Post Followers | Post Likes |
-| Post Interactions | Post Comments | Post Caption | Post Mentions | Post Hashtags |
+|  Data  |  |  | |
+| :-------------: | :-------------: | :-------------: | :-------------: |
+|  Post Time | Post Followers | Post Likes | Post Interactions |
+| Post Comments | Post Caption | Post Mentions | Post Hashtags |
 
 
-Additionally, with each post is an implicit category that has been selected by each user:
+Additionally, with are given data supplied by each user:
 
-|  Explicit Categories  |  |  | | |
+|  Categorical Data  |  |  | | |
 | :-------------: | :-------------: | :-------------: | :-------------: | :-------------: |
 | Beauty  | Photography  | Illustration  |  DIY | Travel |
 | Vlog  | Food | Artist | Musician/DJ | Fashion |
 | Tech | Parenting | Entertainment | Fitness | Lifestyle |
 | Health/Wellness | Automotive | Home Decor | Art/Design | Menswear |
-| Models | News | Personal Style |  |  |
+| Models | News | Personal Style | User Birthday | User Gender |
 
 
 
