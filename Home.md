@@ -83,7 +83,6 @@ In our final data cleaning process, we joined all of our numerical based feature
 For detailed steps in our cleaning process and code snippets, please see: 
 
 [Data Cleaning Wiki Page](https://github.com/lewi0332/flatiron_mod_4_project/wiki/Data-Cleaning-Process) 
-
 ---
 
 ## Natural Language Processing 
