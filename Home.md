@@ -54,7 +54,7 @@ Importantly, most brands are looking for users with a similar follower count as 
 We will address this issue by carefully constructing our model to be certain this feature is prominently represented. 
 
 ---
-## Data Import 
+## Step 1. Data Import 
 
 Fohr will share a .csv file with a small slice of post data.  The Data has been extracted from an Elasticsearch database and manually imported. The file arrived in a format that was far from ideal for our intention to use Python and Pandas for data manipulation. This required some significant manipulation even before we began preprocessing and early data analysis. 
 
@@ -82,7 +82,7 @@ For detailed steps in our cleaning process and code snippets, please see:
 
 ---
 
-## Natural Language Processing 
+## Step 2. Natural Language Processing 
 
 In the next step we will perform some complex processing on each users text data. 
 
@@ -94,7 +94,7 @@ Lorem Ipsum
 
 ---
 
-## Cosine Similarity
+## Step 3. Cosine Similarity
 
 In this step we combine both of our DataFrames and calculate a distances between users given all features combined. 
 
