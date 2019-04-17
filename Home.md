@@ -18,7 +18,7 @@ We will test several models and feature engineering practices to determine the b
 
 # A Social Media Influencer Recommendation 
 
-We connected with [Fohr](http:www.fohr.co) to assist this business with a real world problem.  Fohr connects retail fashion brands with social media influencers with the intention to develop an advertising relationship. Influential social media accounts use their channel to promote products to their followers and Fohr connects influencers to new brands. These relationships are becoming a core strategy of modern marketing efforts and creates a more engaged and credible endorsement for brands. However, while the resulting endorsement is more impactful, it is also smaller in reach and requires a lot of labor to discovering the right brand/influencer partnership. 
+We connected with [Fohr](http:www.fohr.co), an influencer marketing platform, to assist this business with a real world problem.  Fohr connects retail fashion brands with social media influencers with the intention to develop an advertising relationship. Influential social media accounts use their channel to promote products to their followers and Fohr connects influencers to new brands. These relationships are becoming a core strategy of modern marketing efforts and creates a more engaged and credible endorsement for brands. However, while the resulting endorsement is more impactful, it is also smaller in reach and requires a lot of labor to discovering the right brand/influencer partnership. 
 
 Fohr asked to create a more sophisticated recommendation system which could speed up the search process for brands looking for social media accounts to work with.  
 
