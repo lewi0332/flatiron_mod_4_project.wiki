@@ -119,10 +119,14 @@ In this project we attempted many different methods to create a working recommen
 
 This recommendation can be run quickly with light processing power. 
 
+We paired the Cosine Similarity distance of user 17 with the original data and looked at several features. We see that both follower counts and text similarity are very close for these top candidates. These are important features, but truly we need a human to verify similarity in style and tone of these users. 
+
+However, we looked at the caption data between user 17 and user 245... both users primarily mention their pets in the captions! Clearly two users that are alike. 
+
 ![Results_data](https://github.com/lewi0332/flatiron_mod_4_project/blob/master/Images/results_1.png)
 
 ---
 
 ## Next Steps
 
-Going forward we would like to create a working tool that this business can use. To do this we would like to explore the process of streaming data from their Elasticsearch database and produce a .json file.
+Going forward we would like to create a working tool that this business can use. To do this we would like to explore the process of streaming data from their Elasticsearch database into the script directly. This could allow for frequent updates to the data.  Secondly we would like to output the recommendation function to produce a .json file that could be interpreted by the business site to display results. 
