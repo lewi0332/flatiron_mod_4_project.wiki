@@ -42,7 +42,7 @@ Additionally, with are given data supplied by each user:
 
 
 
-## The problem: Given 'User X', find a specified quantity of similar users. 
+**The problem: Given 'User X', find a specified quantity of similar users.**
 
 While the business has filtering capabilities for the attributes of each user, we believe we can use Machine Learning techniques to create a more sophisticated correlation. We will combine set of features that will include a mathematical representation of each users caption data using Natural Language Processing. This will allow brands to find new social media influencers they may not have previously considered or may not have had the time to research caption topics.
 
@@ -78,7 +78,7 @@ In our final data cleaning process, we joined all of our numerical based feature
 For detailed steps in our cleaning process and code snippets, please see: 
 
 [Data Cleaning Detail](https://github.com/lewi0332/flatiron_mod_4_project/wiki/Data-Cleaning-Process) 
---
+-
 
 ---
 
@@ -90,13 +90,9 @@ In the next step we will perform some complex processing on each users text data
 Lorem Ipsum
 
 [NLP Detail](https://github.com/lewi0332/flatiron_mod_4_project/wiki/Natural-Language-Processing)
---
+-
 
----### ## # # 
-***
-
-***
-
+---
 
 ## Cosine Similarity
 
@@ -106,14 +102,9 @@ Initially a K-Means Clustering algorithm was used to model the data into a pre-d
 
 We determined that a Cosine Similarity will allow for a mathematical distance between users and additionally add functionality in choosing the number of users to view in closest proximity. Additionally, this method allows for very interpretable results. 
 
-
-
-
-**Scale data**
-
-**Adjust features to over produce**
-
-**Function to calculate distance from a particular user and return x number of similar users** 
+- Scale data
+- Mathematically adjust features to give them bias in our recommendations 
+- Write a function to calculate distance from a particular user and return "x" number of similar users
 
 A detailed explanation of the process in using Cosine Similarity can be seen here: 
 
