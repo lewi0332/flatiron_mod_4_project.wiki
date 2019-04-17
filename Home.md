@@ -7,7 +7,7 @@
 
 The requirements of this project are to use one of the following topics covered in module 4 to build a model.
 
-- Time Series
+- Time Series Analysis
 - Recommendation Systems
 - Clustering
 - Deep Neural Networks
@@ -115,10 +115,12 @@ A detailed explanation of the process in using Cosine Similarity can be seen her
 
 ## Results
 
-Lorem Ipsum 
+In this project we attempted many different methods to create a working recommendation. K-Means Clustering and Neural Networks for our Natural Language Processing. While the steps involved in the natural language processing are sophisticated, ultimately our recommendation is done best with a fairly simply calculation performed twice in succession. 
+
+This recommendation can be run quickly with light processing power. 
 
 ---
 
 ## Next Steps
 
-Lorem Ipsum
+Going forward we would like to create a working tool that this business can use. To do this we would like to explore the process of streaming data from their Elasticsearch database and produce a .json file.
