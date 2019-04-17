@@ -1,6 +1,6 @@
-# Data Cleaning Process
+---
 
-Fohr was able to send us a .csv file from their Elastic Data base.  However, this file was not nearly ready to be used in Python.  Initially, each column was inside a dict item inside the first cell. However, instead of Key:Value pairs, the dict contained a single string with each value labeled and proceeded with a "=>" character and then separated by commas. This gave us some structure to work with in divided each value. 
+Fohr was able to send us a .csv file from their [Elasticsearch Database](https://www.elastic.co/blog/found-elasticsearch-as-nosql).  However, this file was not nearly ready to be used in Python.  Initially, each column was inside a dictionary-like item inside the first cell. However, instead of Key:Value pairs, the dict contained a single string with each value labeled and proceeded with a "=>" character and then separated by commas. This gave us some structure to work with in divided each value. 
 
 A look at the DataFrame from the initial csv import:
 ![Original DataFrame](https://github.com/lewi0332/flatiron_mod_4_project/blob/master/Images/Screen%20Shot%202019-04-17%20at%209.58.21%20AM.png)
@@ -94,9 +94,11 @@ df.post_comments = pd.to_numeric(df.post_comments)
 
 We repeat similar steps for id, interactions, likes, and followers. 
 
-### Save to CSV
+### Save Numerical Values to CSV
 
 Next we will reduce our DataFrame to only the numerical based columns and save this data to a CSV to be used in our model. 
+
+Lastly, we group all post data by the User and take the **mean** of each value. 
 
 ```
 df.fillna(value=0, inplace=True)
@@ -136,10 +138,36 @@ df_text.drop('description', axis=1, inplace=True)
 
 ```
 
+### Light Text Cleaning
+
+Before starting the Natural Language Process we will remove some obvious characters from each list of words. 
+
+```
+#We replace this string value separately as we need to replace it with a space so as to not automatically concatenate the surrounding words. 
+df_text.all_text = pd.DataFrame(df_text['all_text'].str.replace('\n-\n', ' '))
+
+#create a list of characters to simply remove
+bad_character_list = ['\\n•', '\\n', '\n', ',', '.', '?', '!', ')', '(', '#', '&', '\r', '"', '\r\n\r\n']
+
+#run a for loop over the text and replace each character with nothing. 
+for symbol in bad_character_list:
+    df_text.all_text = pd.DataFrame(df_text['all_text'].str.replace(symbol, '', regex=False))
+```
+### Save to CSV
+
+Write this text only DataFrame into a CSV to be loaded in the next step. 
+
+```
+df_text.to_csv('text_per_user.csv')
+```
+
+## Next
+
+From here we will write scripts to further process the data and run a Cosine Similarity with each file in succession. 
+
 
 
  
-
 
 
 
