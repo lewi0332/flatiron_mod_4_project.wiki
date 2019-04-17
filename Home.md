@@ -44,7 +44,7 @@ Additionally, with are given data supplied by each user:
 
 ## The problem: Given 'User X', find a specified quantity of similar users. 
 
-While the business' site has filtering capabilities for the attributes of each user, we believe we can use Machine Learning techniques to create a more sophisticated correlation. We will combine set of features that will include a mathematical representation of each users caption data using Natural Language Processing. This will allow brands to find new social media influencers they may not have previously considered or may not have had the time to research caption topics.
+While the business has filtering capabilities for the attributes of each user, we believe we can use Machine Learning techniques to create a more sophisticated correlation. We will combine set of features that will include a mathematical representation of each users caption data using Natural Language Processing. This will allow brands to find new social media influencers they may not have previously considered or may not have had the time to research caption topics.
 
 Importantly, most brands are looking for users with a similar follower count as this generally determines the cost per post and matches marketing strategy: 
 
@@ -56,7 +56,7 @@ We will address this issue by carefully constructing our model to be certain thi
 ---
 ## Data Import 
 
-Fohr will share data in the form of a .csv file with post data.  The Data has been extracted from an Elastic database and manually imported. The file arrived in a format that was far from ideal for our intention to use Python and Pandas for data manipulation. This required some significant manipulation even before we began preprocessing and early data analysis. 
+Fohr will share a .csv file with a small slice of post data.  The Data has been extracted from an Elasticsearch database and manually imported. The file arrived in a format that was far from ideal for our intention to use Python and Pandas for data manipulation. This required some significant manipulation even before we began preprocessing and early data analysis. 
 
 **Data Manipulation**
 
@@ -100,11 +100,12 @@ Lorem Ipsum
 
 ## Cosine Similarity
 
-In this step we calculate a distance from a particular user given all features combined. 
+In this step we combine both of our DataFrames and calculate a distances between users given all features combined. 
 
 Initially a K-Means Clustering algorithm was used to model the data into a pre-determined number of clusters of like users. This method produced interesting results that may work for another application. Certain clusters were much more popular than others. This would produce vague results for many users and very specific results for others. 
 
-We determined that a Cosine Similarity will allow for a mathematical distance between users and additionally add functionality in choosing the number of users to view in closest proximity. Additionally, this method allows for a very interpretable results. 
+We determined that a Cosine Similarity will allow for a mathematical distance between users and additionally add functionality in choosing the number of users to view in closest proximity. Additionally, this method allows for very interpretable results. 
+
 
 
 
