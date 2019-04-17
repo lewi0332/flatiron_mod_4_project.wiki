@@ -1,9 +1,7 @@
 # Flatiron School Module 4 Project
 ---
 
-## Flatiron School - NYC 
-
-## Data Science Immersive - Jan 28th, 2019 Cohort
+## Data Science Immersive NYC - Jan 28th, 2019 Cohort
 
 ## Contributors - [Luke Borsare](https://github.com/eb9982) and [Derrick Lewis](https://github.com/lewi0332)
 
