@@ -84,10 +84,8 @@ For detailed steps in our cleaning process and code snippets, please see:
 
 ## 2. Natural Language Processing 
 
-In the next step we will perform some complex processing on each users text data. 
+The goal of using NLP in this project was to achieve some level of understanding of the semantic relationships between individual users and highly weighing these relationships so as to recommend users with similar semantic styles/contents. Ideally, the semantic similarity metric would see users fall into clusters of like users based on style/content. Thus, we generated three dimensional and two dimensional images, paying particular attention the spatial relationships between users, in order to evaluate the effectiveness of our methods of organizing users based on semantic similarity. The visualization process entailed dimensionality reduction via Latent Semantic Analysis(by way of Truncated SVD) for our Count and TF-IDF Vectors and Principal Component Analysis (PCA) for our Semantic Similarity Index. Ultimately we decided that a Semantic Similarity Index established more accurate and effective semantic relationships between users so this is the method we used for the final recommendation system.
 
-
-Lorem Ipsum
 
 [NLP Detail](https://github.com/lewi0332/flatiron_mod_4_project/wiki/2.-Natural-Language-Processing)
 -
