@@ -125,6 +125,10 @@ However, we looked at the caption data between user 17 and user 245... both user
 
 ![Results_data](https://github.com/lewi0332/flatiron_mod_4_project/blob/master/Images/results_1.png)
 
+Here is another view of a user with less text similarity to the population. 
+
+![Results_data](https://github.com/lewi0332/flatiron_mod_4_project/blob/master/Images/results_2.png)
+
 ---
 
 ## Next Steps
